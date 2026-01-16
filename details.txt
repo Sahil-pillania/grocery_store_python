@@ -1,0 +1,5 @@
+Database tables 
+1. orders
+2. order details
+3. products
+4. uom
