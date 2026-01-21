@@ -1,5 +1,16 @@
-Database tables 
+Database - grocery_store
+
 1. orders
 2. order details
 3. products
 4. uom
+
+backend:
+-> products_dao contains all action functions for product.
+-> order_dao contains all action functions for ordering.
+-> uom_dao contains all action functions of accessing the uom into frontend and all.
+-> server.py -> contains flask code to connect server.
+-> sql_connection.py -> contains the connection to mysql.
+
+frontend:
+UI folder contains HTML, CSS and JS files which will reflect our site on browser.
